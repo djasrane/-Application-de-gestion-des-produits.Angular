@@ -1,0 +1,22 @@
+/* Style pour le banner (En-tête) */
+h1 {
+    background-color:#2e4db3;
+    color: white;
+    padding: 20px 40px;
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+    font-size: 2.5em;
+    text-transform: uppercase;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    margin: 20px 0;
+    letter-spacing: 2px;
+  }
+
+  /* Style pour le survol (hover) du titre */
+  h1:hover {
+    background-color: #45a049;
+    cursor: pointer;
+    transform: scale(1.05);
+    transition: transform 0.3s ease, background-color 0.3s ease;
+  }
